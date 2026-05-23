@@ -29,7 +29,7 @@ export default function Education() {
       className="section-hidden"
       style={{
         padding: "100px 24px",
-        background: "rgba(18,18,26,0.5)",
+        background: "var(--section-alt)",
       }}
     >
       <div style={{ maxWidth: "1100px", margin: "0 auto" }}>

@@ -5,7 +5,6 @@ import Image from "next/image";
 const roles = [
   "Computer Science Student",
   "Web Developer",
-  "AI Enthusiast",
   "Problem Solver",
 ];
 
@@ -36,8 +35,11 @@ export default function Hero() {
         }, 35);
         return () => clearTimeout(t);
       } else {
-        setRoleIndex((i) => (i + 1) % roles.length);
-        setTyping(true);
+        const t = setTimeout(() => {
+          setRoleIndex((i) => (i + 1) % roles.length);
+          setTyping(true);
+        }, 0);
+        return () => clearTimeout(t);
       }
     }
   }, [charIndex, typing, roleIndex]);
@@ -143,7 +145,7 @@ export default function Hero() {
             overflow: "hidden",
           }}
         >
-          <Image src="/profile.jpg" alt="Profile" fill style={{ objectFit: "cover" }} />
+          <Image src="/profile.png" alt="Stotaw Tilahun" fill style={{ objectFit: "cover" }} priority />
         </div>
 
         {/* Badge */}
@@ -158,7 +160,7 @@ export default function Hero() {
             borderRadius: "50px",
             padding: "6px 16px",
             fontSize: "0.82rem",
-            color: "#a89fff",
+            color: "#d4d0ff",
             marginBottom: "20px",
             fontWeight: 500,
           }}
@@ -246,7 +248,7 @@ export default function Hero() {
           }}
         >
           {[
-            { value: "2+", label: "Projects Built" },
+            { value: "4+", label: "Projects Built" },
             { value: "5+", label: "Technologies" },
             { value: "3rd", label: "Year Student" },
           ].map((s) => (

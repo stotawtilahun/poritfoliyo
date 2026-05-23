@@ -12,7 +12,6 @@ const links = [
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
-  const [active, setActive] = useState("");
 
   useEffect(() => {
     const onScroll = () => setScrolled(window.scrollY > 40);
@@ -34,7 +33,7 @@ export default function Navbar() {
         alignItems: "center",
         justifyContent: "space-between",
         background: scrolled
-          ? "rgba(10,10,15,0.92)"
+          ? "color-mix(in srgb, var(--bg) 94%, transparent)"
           : "transparent",
         backdropFilter: scrolled ? "blur(16px)" : "none",
         borderBottom: scrolled ? "1px solid rgba(108,99,255,0.15)" : "none",
@@ -64,7 +63,7 @@ export default function Navbar() {
           </a>
         ))}
         <a
-          href="mailto:stotawtilahun@gmail.com"
+          href="mailto:stotawtilahun21@gmail.com"
           className="btn-primary"
           style={{ padding: "8px 20px", fontSize: "0.85rem" }}
         >
@@ -97,7 +96,7 @@ export default function Navbar() {
             top: "64px",
             left: 0,
             right: 0,
-            background: "rgba(10,10,15,0.97)",
+            background: "var(--bg)",
             backdropFilter: "blur(16px)",
             borderBottom: "1px solid rgba(108,99,255,0.2)",
             padding: "16px 24px 24px",
@@ -124,7 +123,7 @@ export default function Navbar() {
             </a>
           ))}
           <a
-            href="mailto:stotawtilahun@gmail.com"
+            href="mailto:stotawtilahun21@gmail.com"
             className="btn-primary"
             style={{ textAlign: "center", justifyContent: "center" }}
           >

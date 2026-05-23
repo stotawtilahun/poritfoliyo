@@ -25,10 +25,10 @@ export default function Contact() {
     {
       icon: "📧",
       label: "Email",
-      value: "stotawtilahun@gmail.com",
-      href: "mailto:stotawtilahun@gmail.com",
+      value: "stotawtilahun21@gmail.com",
+      href: "mailto:stotawtilahun21@gmail.com",
       color: "#6c63ff",
-      copyValue: "stotawtilahun@gmail.com",
+      copyValue: "stotawtilahun21@gmail.com",
     },
     {
       icon: "📞",
@@ -125,7 +125,7 @@ export default function Contact() {
           I&apos;m a motivated CS student ready to contribute, learn, and grow in a professional environment.
         </p>
         <a
-          href="mailto:stotawtilahun@gmail.com"
+          href="mailto:stotawtilahun21@gmail.com"
           className="btn-primary"
           style={{ fontSize: "1rem", padding: "14px 32px" }}
         >

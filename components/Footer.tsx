@@ -7,7 +7,7 @@ export default function Footer() {
         borderTop: "1px solid rgba(108,99,255,0.15)",
         padding: "32px 24px",
         textAlign: "center",
-        background: "rgba(10,10,15,0.8)",
+        background: "var(--section-alt)",
       }}
     >
       <div style={{ maxWidth: "1100px", margin: "0 auto" }}>
